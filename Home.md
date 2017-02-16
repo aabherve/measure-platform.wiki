@@ -1,1 +1,7 @@
-Welcome to the measure-platform wiki!
+Documentation in Progress
+
+* Quick Start with Measure Platform 
+ * Installation
+ * First Steps
+* Measure Platform Overview
+* Measure Platform Architecture
